@@ -1,0 +1,1 @@
+griefSpace provides users with three main systems: journal system, insight panel and settings.
